@@ -1,0 +1,15 @@
+{
+  "client_id": "",
+  "redirect_uri": "msauth://com.ledgerai/4UV27n3dmdg9p90T5hIsdNzfrd0%3D",
+  "broker_redirect_uri_registered": true,
+  "account_mode": "SINGLE",
+  "authorities": [
+    {
+      "type": "AAD",
+      "audience": {
+        "type": "AzureADandPersonalMicrosoftAccount",
+        "tenant_id": "common"
+      }
+    }
+  ]
+}

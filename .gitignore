@@ -1,0 +1,33 @@
+# ============ 隐私数据（不推送） ============
+no-push/
+
+# ============ Gradle 构建产物 ============
+build/
+app/build/
+.gradle/
+.gradle-home/
+.gradle-user-home/
+local.properties
+
+# ============ IDE / 编辑器 ============
+.idea/
+*.iml
+.kotlin/
+.claude/
+
+# ============ Python 虚拟环境 ============
+.venv/
+
+# ============ 快照 / 备份 ============
+.ledgerai_snapshots/
+
+# ============ macOS 系统文件 ============
+.DS_Store
+Thumbs.db
+
+# ============ 临时文件 ============
+*.log
+*.tmp
+*.swp
+*.swo
+*~
